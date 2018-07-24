@@ -9,13 +9,14 @@ A user opens the app and is taken to a page where they can select a grocery item
 ​
 # Technical
 ## Models
+<br> groceryShops - name: String </br>
+<br> groceryItems - name: String, price: String </br>
+​
+## Views
 <br> First page - 2 UITextViews / 1 UIButton </br>
 <br>Second page - Navigation bar / Search tab / table view cell </br>
 <br>Third page - Navigation bar / Search tab / table view cell </br>
 <br>Fourth page - Table view cell for price comparison </br>
-​
-## Views
-sketches in book!
 ​
 ## Controllers
 <ls>MainViewController - Is the initial view controller / brief description of app / explore button. </ls>
@@ -29,21 +30,20 @@ Grocery shops API
 # Weekly Milestone
 ## Week 4 - Usable Build
 [List of tasks needed to be complete before you can start user testing]
-- task 1
-- task 2
-- task 3
-- [...]
+- Create the main storyboard
+- category storyboard
+- item storyboard
+- add segues to every button
+- Find a grocery API
+- code in the API 
 ​
 ## Week 5 - Finish Features
 [List of tasks to complete the implementation of features]
-- task 1
-- task 2
-- task 3
-- [...]
+- continue on the API
+- user test
+
 ​
 ## Week 6 - Polish
 [List of tasks needed to polish and ship to the app store]
-- task 1
-- task 2
-- task 3
-- [...]
+- polish 
+- ship to app store
